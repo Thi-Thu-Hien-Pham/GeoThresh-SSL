@@ -1,6 +1,6 @@
 # GeoThresh-SSL
 
-**Horizon-Calibrated Exponential Moving Average and Geometric-Thresholded Consistency for Low-Label 3D Medical Image Segmentation**
+**Calibrated Temporal Memory and Regime-Dependent Consistency for Low-Label 3D Medical Image Segmentation**
 
 [![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue.svg)](https://www.python.org/downloads/)
 [![PyTorch 2.1+](https://img.shields.io/badge/pytorch-2.1%2B-orange.svg)](https://pytorch.org/)
