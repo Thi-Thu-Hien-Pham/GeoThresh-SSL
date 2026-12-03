@@ -6,8 +6,6 @@
 [![PyTorch 2.1+](https://img.shields.io/badge/pytorch-2.1%2B-orange.svg)](https://pytorch.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-Repository: [https://github.com/Thi-Thu-Hien-Pham/GeoThresh-SSL](https://github.com/Thi-Thu-Hien-Pham/GeoThresh-SSL)
-
 ---
 
 ## Overview
